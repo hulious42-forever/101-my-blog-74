@@ -1,0 +1,25 @@
+/*main style sheet*/
+
+body {
+    /* css properties */
+    background-color: lightgreen;
+    font-family: Arial, helvetica
+}
+
+h1 {
+    color: red;
+}
+
+/*class selector (.class-name) */ 
+.item1 {
+
+    color: blue;
+    font-size: 16px;
+}
+
+Footer { 
+    
+    color: yellow;
+    text-align: center;
+    padding: 30px;
+}
