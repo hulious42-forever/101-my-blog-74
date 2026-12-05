@@ -1,0 +1,67 @@
+body{
+    font-family: arial;
+}
+
+header{
+    background-color: black;
+    color:white;
+}
+.study-photo {
+  display: block;
+  width: auto;
+  max-width: min(1000px,100%);
+  height: auto;
+  margin: 0 auto;
+}
+.navigation a{
+    color:white;
+}
+
+
+.navigation{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+
+.lg-text{
+    font-size: 28px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.sm-text{
+    font-size: 14px;
+    color:gray;
+    text-align: center;
+}
+/*Place cards in a row*/
+.flex-section{
+    display:flex;
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap:16px;
+    padding: 16px;
+}
+/* Give each card a border and space around its content */
+.flex-section .card {
+  box-sizing: border-box;
+  width: 260px;
+  max-width: 100%;
+  padding: 16px;
+  border: 1px solid #cccccc;
+  border-radius: 8px;
+  background-color: white;
+  text-align: center;
+}
+
+/* Fit each image inside its card */
+.flex-section .card img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: 140px;
+  object-fit: cover;
+}
