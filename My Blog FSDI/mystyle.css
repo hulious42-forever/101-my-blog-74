@@ -1,67 +1,177 @@
+/*global*/
 body{
-    font-family: arial;
+    font-family: Helvetica;
+    background-color: antiquewhite;
 }
-
-header{
-    background-color: black;
-    color:white;
+a{
+    text-decoration: none;
+    color: rgb(6, 6, 6);
+    font-weight: bold;
 }
-.study-photo {
-  display: block;
-  width: auto;
-  max-width: min(1000px,100%);
-  height: auto;
-  margin: 0 auto;
+img{
+    max-width: 45%;
+    height: auto;
+    display: block;
+    margin: 0 auto
 }
-.navigation a{
-    color:white;
-}
-
-
+/*header*/
 .navigation{
     display: flex;
     justify-content: space-around;
-    align-items: center;
-}
-
-
-.lg-text{
-    font-size: 28px;
-    font-weight: bold;
-    text-align: center;
-}
-
-.sm-text{
-    font-size: 14px;
-    color:gray;
-    text-align: center;
-}
-/*Place cards in a row*/
-.flex-section{
-    display:flex;
-    flex-direction: row;
-    justify-content: center;
+    align-items: right;
+    padding: 20px;
     flex-wrap: wrap;
-    gap:16px;
+    gap: 12px 24px;
+    padding: 20px 32px;
+}
+.navigation h1,
+.navigation p {
+    margin: 0;
+}
+.navigation nav {
+    display: flex;
+    align-items:center;
+    flex-wrap: wrap;
+    gap: 8px 24px;
+    margin-left: auto;
+}
+
+nav a{
+    margin: right 50px;
+    padding:8px
+}
+/*dish-month*/
+.dish-options-container {
+    max-width: 1100px;
+    margin: 32px auto;
+    padding: 0 16px;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.dish-month-container {
+    grid-column: 1 / -1;
+    display: flex;
+    align-items: stretch;
+    overflow: hidden;
+    background-color: #fffaf3;
+    border: 1px solid #d8c8af;
+    border-radius: 12px;
+}
+
+.dish-month-img,
+.dish-month-text {
+    width: 50%;
+}
+
+.dish-month-img img {
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    object-fit: cover;
+}
+
+.dish-month-text {
+    box-sizing: border-box;
+    padding: 32px;
+}
+
+.dish-month-text h2,
+.dish-month-text p {
+    margin-top: 0;
+}
+
+.dish-price {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-top: 16px;
+}
+
+.dish-price p,
+.option-price {
+    margin: 0;
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.btn {
+    display: inline-block;
+    background-color: orange;
+    color: antiquewhite;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+
+.dish-option {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    background-color: #fffaf3;
+    border: 1px solid #d8c8af;
+    border-radius: 12px;
+}
+
+.dish-option img {
+    width: 100%;
+    height: 280px;
+    max-width: none;
+    object-fit: cover;
+}
+
+.dish-option-text {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: 10px;
     padding: 16px;
 }
-/* Give each card a border and space around its content */
-.flex-section .card {
-  box-sizing: border-box;
-  width: 260px;
-  max-width: 100%;
-  padding: 16px;
-  border: 1px solid #cccccc;
-  border-radius: 8px;
-  background-color: white;
-  text-align: center;
+
+.dish-option-text h2,
+.dish-option-text p {
+    margin: 0;
 }
 
-/* Fit each image inside its card */
-.flex-section .card img {
-  display: block;
-  width: 100%;
-  max-width: 100%;
-  height: 140px;
-  object-fit: cover;
+.dish-option .option-price {
+    margin-top: auto;
+    padding-top: 12px;
+    font-size: 1.25rem;
+    color: #354c2a;
+}
+
+.dish-option .btn {
+    align-self: flex-start;
+    margin: 0 16px 16px;
+}
+
+@media (max-width: 700px) {
+    .dish-options-container {
+        grid-template-columns: 1fr;
+    }
+
+    .dish-month-container {
+        grid-column: 1;
+        flex-direction: column;
+    }
+
+    .dish-month-img,
+    .dish-month-text {
+        width: 100%;
+    }
+
+    .dish-month-img img {
+        height: 220px;
+    }
+
+    .dish-month-text {
+        padding: 24px 16px;
+    }
+
+    .dish-option img {
+        height: 220px;
+    }
 }
