@@ -1,0 +1,49 @@
+.form-container{
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 840px;
+    background-color: lightgray;
+    padding: 20px;
+    margin: 50px auto;
+    font-family: Helvetica, Arial, sans-serif;;
+}
+.input-container{
+    display:flex;
+    flex-direction: row;
+    margin-bottom: 20px;
+    font-family: helvetica;
+}
+.input-container label{
+    width: 10%;
+    font-weight: bold;
+    font-family: helvetica;
+}
+.input-container input,
+.input-container textarea{
+    width: 90%;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+}
+.btn-send{
+    background-color: black;
+    color:white;
+        padding: 10px 20px;
+        border:none;
+        cursor:pointer;
+        border-radius: 5px;
+    }
+
+    @media (max-width: 600px) {
+    .input-container {
+        flex-direction: column;
+        gap: 6px;
+    }
+
+    .input-container label,
+    .input-container input,
+    .input-container textarea {
+        box-sizing: border-box;
+        width: 100%;
+    }
+}
