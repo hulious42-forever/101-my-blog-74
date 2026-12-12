@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="mystyle.css">
+    <link rel="stylesheet" href="createReservation.css">
+    <title>Create reservation</title>
+</head>
+<body>
+    <header class="site-init">
+        <h1>My restaurant</h1>
+        <nav class="navigation">
+            <a href="index.html">Home</a>
+            <a href="reservations.html">Reservations</a>
+            <a href="createReservation.html">Create a reservation</a>
+        </nav>
+    </header>
+    <main>
+        <div class="reservation-wrapper">
+            <div class="reservation-header">
+                
+                <h1>Reserve your table</h1>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nam voluptas nobis officia nesciunt. </p>
+            </div>
+            <form class="reservation-form">
+                <!-- Date, Time, Guest Name, Party Size, Status. -->
+                <div class="input-group">
+                    <label>Date</label>
+                    <input type="date">
+                </div>
+
+                <div class="input-group">
+                    <label>Time:</label>
+                    <input type="time">
+                </div>
+                <div class="input-group">
+    <label for="guestName">Guest Name:</label>
+    <input type="text" id="guestName" name="guestName"
+           placeholder="Enter full name" required>
+</div>
+
+<div class="input-group">
+    <label for="partySize">Party Size:</label>
+    <input type="number" id="partySize" name="partySize"
+           min="1" step="1" placeholder="Enter party size" required>
+</div>
+
+<div class="input-group">
+    <label for="status">Status:</label>
+    <select id="status" name="status">
+        <option value="pending" selected>Pending</option>
+        <option value="confirmed">Confirmed</option>
+        <option value="cancelled">Cancelled</option>
+    </select>
+</div>
+
+                
+            </form>
+        </div>
+    </main>
+</body>
+</html>
