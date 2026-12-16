@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order &amp; Pay | Corner Table</title>
+    <link rel="stylesheet" href="mystyle.css">
+</head>
+<body>
+    <header>
+        <div class="navigation">
+            <div class="brand">
+                <h1><a href="index.html">Corner Table</a></h1>
+                <p>Restaurant &amp; Catering Services</p>
+            </div>
+            <nav aria-label="main navigation">
+                <a href="index.html">Home</a>
+                <a href="menu.html">Menu</a>
+                <a href="reservations.html">Reservations</a>
+                <a href="createreservation.html">Book a Table</a>
+                <a href="payment.html" aria-current="page">Order &amp; Pay</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="page">
+        <div class="page-intro">
+            <h2>Checkout</h2>
+            <p>Review your order and enter your payment details.</p>
+        </div>
+
+        <!-- Grid: form on the left, order summary on the right (stacks on tablet/mobile) -->
+        <div class="checkout">
+            <form class="form-card payment-form" action="#" method="post">
+
+                <!-- 1. Contact details -->
+                <fieldset>
+                    <legend>1. Contact details</legend>
+                    <div class="form-row">
+                        <div class="input-group">
+                            <label for="fullName">Full name</label>
+                            <input type="text" id="fullName" name="fullName"
+                                   autocomplete="name" placeholder="Jane Doe" required>
+                        </div>
+                        <div class="input-group">
+                            <label for="phone">Phone</label>
+                            <input type="tel" id="phone" name="phone"
+                                   autocomplete="tel" placeholder="(555) 123-4567" required>
+                        </div>
+                    </div>
+                    <div class="input-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email"
+                               autocomplete="email" placeholder="you@example.com" required>
+                        <span class="hint">We'll send your receipt here.</span>
+                    </div>
+                </fieldset>
+
+                <!-- 2. Pickup or delivery (custom radio cards) -->
+                <fieldset>
+                    <legend>2. How do you want your food?</legend>
+                    <div class="choice-group">
+                        <label class="choice">
+                            <input type="radio" name="orderType" value="pickup">
+                            <span><strong>Pickup</strong><small>Ready in 20 min</small></span>
+                        </label>
+                        <label class="choice">
+                            <input type="radio" name="orderType" value="delivery" checked>
+                            <span><strong>Delivery</strong><small>+$5.00 · 45 min</small></span>
+                        </label>
+                        <label class="choice">
+                            <input type="radio" name="orderType" value="dine-in">
+                            <span><strong>Dine in</strong><small>Pay at your table</small></span>
+                        </label>
+                    </div>
+                </fieldset>
+
+                <!-- 3. Card details -->
+                <fieldset>
+                    <legend>3. Payment</legend>
+
+                    <div class="choice-group card-types">
+                        <label class="choice">
+                            <input type="radio" name="cardType" value="visa" checked>
+                            <span><strong>Visa</strong></span>
+                        </label>
+                        <label class="choice">
+                            <input type="radio" name="cardType" value="mastercard">
+                            <span><strong>Mastercard</strong></span>
+                        </label>
+                        <label class="choice">
+                            <input type="radio" name="cardType" value="amex">
+                            <span><strong>Amex</strong></span>
+                        </label>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="cardName">Name on card</label>
+                        <input type="text" id="cardName" name="cardName"
+                               autocomplete="cc-name" placeholder="Jane Doe" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="cardNumber">Card number</label>
+                        <input type="text" id="cardNumber" name="cardNumber"
+                               inputmode="numeric" autocomplete="cc-number"
+                               pattern="[0-9 ]{13,19}" maxlength="19"
+                               placeholder="1234 5678 9012 3456" required>
+                    </div>
+
+                    <div class="form-row thirds">
+                        <div class="input-group">
+                            <label for="expiry">Expiration (MM/YY)</label>
+                            <input type="text" id="expiry" name="expiry"
+                                   inputmode="numeric" autocomplete="cc-exp"
+                                   pattern="(0[1-9]|1[0-2])/[0-9]{2}" maxlength="5"
+                                   placeholder="MM/YY" required>
+                        </div>
+                        <div class="input-group">
+                            <label for="cvv">CVV</label>
+                            <input type="text" id="cvv" name="cvv"
+                                   inputmode="numeric" autocomplete="cc-csc"
+                                   pattern="[0-9]{3,4}" maxlength="4"
+                                   placeholder="123" required>
+                        </div>
+                        <div class="input-group">
+                            <label for="zip">ZIP code</label>
+                            <input type="text" id="zip" name="zip"
+                                   inputmode="numeric" autocomplete="postal-code"
+                                   pattern="[0-9]{5}" maxlength="5"
+                                   placeholder="92101" required>
+                        </div>
+                    </div>
+                </fieldset>
+
+                <!-- 4. Extras -->
+                <fieldset>
+                    <legend>4. Extras</legend>
+                    <div class="input-group">
+                        <label for="tip">Add a tip</label>
+                        <select id="tip" name="tip">
+                            <option value="0">No tip</option>
+                            <option value="10">10%</option>
+                            <option value="15" selected>15%</option>
+                            <option value="20">20%</option>
+                        </select>
+                    </div>
+                    <div class="input-group">
+                        <label for="notes">Special instructions</label>
+                        <textarea id="notes" name="notes"
+                                  placeholder="Allergies, extra sauce, gate code..."></textarea>
+                    </div>
+
+                    <label class="check">
+                        <input type="checkbox" name="saveCard">
+                        <span>Save this card for next time</span>
+                    </label>
+                    <label class="check">
+                        <input type="checkbox" name="terms" required>
+                        <span>I agree to the terms and conditions</span>
+                    </label>
+                </fieldset>
+
+                <button type="submit" class="btn btn-full">Place order · $134.60</button>
+                <p class="secure-note">🔒 Your payment information is encrypted.</p>
+            </form>
+
+            <!-- Order summary -->
+            <aside class="form-card order-summary" aria-labelledby="summary-title">
+                <h2 id="summary-title">Your order</h2>
+                <ul class="summary-list">
+                    <li><span>1 × Chicken and Waffles</span><span>$75.00</span></li>
+                    <li><span>1 × Balanced Bowl</span><span>$45.00</span></li>
+                </ul>
+                <div class="summary-line"><span>Subtotal</span><span>$120.00</span></div>
+                <div class="summary-line"><span>Tax (8%)</span><span>$9.60</span></div>
+                <div class="summary-line"><span>Delivery</span><span>$5.00</span></div>
+                <div class="summary-line total"><span>Total</span><span>$134.60</span></div>
+                <a class="hint" href="menu.html">← Add more from the menu</a>
+            </aside>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div>
+                <h2>Corner Table</h2>
+                <p>Restaurant &amp; Catering Services</p>
+            </div>
+            <div>
+                <h3>Hours</h3>
+                <p>Tue – Sun: 11am – 10pm</p>
+                <p>Closed Mondays</p>
+            </div>
+            <div>
+                <h3>Contact</h3>
+                <p>123 Main Street</p>
+                <p>(555) 123-4567</p>
+            </div>
+        </div>
+        <p class="copyright">&copy; 2026 Corner Table</p>
+    </footer>
+</body>
+</html>

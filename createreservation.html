@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book a Table | Corner Table</title>
+    <link rel="stylesheet" href="mystyle.css">
+</head>
+<body>
+    <header>
+        <div class="navigation">
+            <div class="brand">
+                <h1><a href="index.html">Corner Table</a></h1>
+                <p>Restaurant &amp; Catering Services</p>
+            </div>
+            <nav aria-label="main navigation">
+                <a href="index.html">Home</a>
+                <a href="menu.html">Menu</a>
+                <a href="reservations.html">Reservations</a>
+                <a href="createreservation.html" aria-current="page">Book a Table</a>
+                <a href="payment.html">Order &amp; Pay</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="page">
+        <div class="reservation-wrapper">
+            <div class="page-intro">
+                <h2>Reserve your table</h2>
+                <p>Pick a date and time and we'll save a seat for you.</p>
+            </div>
+
+            <form class="form-card reservation-form" action="#" method="post">
+                <!-- Date, Time, Guest Name, Party Size, Status -->
+                <div class="form-row">
+                    <div class="input-group">
+                        <label for="date">Date</label>
+                        <input type="date" id="date" name="date" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="time">Time</label>
+                        <input type="time" id="time" name="time" min="11:00" max="22:00" required>
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label for="guestName">Guest Name</label>
+                    <input type="text" id="guestName" name="guestName"
+                           placeholder="Enter full name" required>
+                </div>
+
+                <div class="form-row">
+                    <div class="input-group">
+                        <label for="partySize">Party Size</label>
+                        <input type="number" id="partySize" name="partySize"
+                               min="1" max="12" step="1" placeholder="Enter party size" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="status">Status</label>
+                        <select id="status" name="status">
+                            <option value="pending" selected>Pending</option>
+                            <option value="confirmed">Confirmed</option>
+                            <option value="cancelled">Cancelled</option>
+                        </select>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn btn-full">Reserve table</button>
+            </form>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div>
+                <h2>Corner Table</h2>
+                <p>Restaurant &amp; Catering Services</p>
+            </div>
+            <div>
+                <h3>Hours</h3>
+                <p>Tue – Sun: 11am – 10pm</p>
+                <p>Closed Mondays</p>
+            </div>
+            <div>
+                <h3>Contact</h3>
+                <p>123 Main Street</p>
+                <p>(555) 123-4567</p>
+            </div>
+        </div>
+        <p class="copyright">&copy; 2026 Corner Table</p>
+    </footer>
+</body>
+</html>

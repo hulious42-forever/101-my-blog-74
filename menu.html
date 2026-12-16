@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu | Corner Table</title>
+    <link rel="stylesheet" href="mystyle.css">
+</head>
+<body>
+    <header>
+        <div class="navigation">
+            <div class="brand">
+                <h1><a href="index.html">Corner Table</a></h1>
+                <p>Restaurant &amp; Catering Services</p>
+            </div>
+            <nav aria-label="main navigation">
+                <a href="index.html">Home</a>
+                <a href="menu.html" aria-current="page">Menu</a>
+                <a href="reservations.html">Reservations</a>
+                <a href="createreservation.html">Book a Table</a>
+                <a href="payment.html">Order &amp; Pay</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="page">
+        <div class="page-intro">
+            <h2>Our Menu</h2>
+            <p>Everything is made fresh to order. Let your server know about any allergies.</p>
+        </div>
+
+        <div class="table-card">
+            <!-- data-label is shown next to each value when the table stacks on phones -->
+            <table class="data-table menu-table">
+                <thead>
+                    <tr>
+                        <th scope="col">Dish</th>
+                        <th scope="col">Description</th>
+                        <th scope="col" class="price">Price</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr class="category">
+                        <th scope="colgroup" colspan="3">Starters</th>
+                    </tr>
+                    <tr>
+                        <td class="dish-name" data-label="Dish">Garden Salad <span class="tag">V</span></td>
+                        <td class="description" data-label="Description">Mixed greens, cherry tomatoes, cucumber and house vinaigrette.</td>
+                        <td class="price" data-label="Price">$12</td>
+                    </tr>
+                    <tr>
+                        <td class="dish-name" data-label="Dish">Crispy Wings</td>
+                        <td class="description" data-label="Description">Honey-glazed chicken wings with a ranch dipping sauce.</td>
+                        <td class="price" data-label="Price">$16</td>
+                    </tr>
+                    <tr>
+                        <td class="dish-name" data-label="Dish">Tomato Soup <span class="tag">V</span></td>
+                        <td class="description" data-label="Description">Roasted tomato soup served with toasted bread.</td>
+                        <td class="price" data-label="Price">$10</td>
+                    </tr>
+                </tbody>
+
+                <tbody>
+                    <tr class="category">
+                        <th scope="colgroup" colspan="3">Mains</th>
+                    </tr>
+                    <tr>
+                        <td class="dish-name" data-label="Dish">Chicken and Waffles</td>
+                        <td class="description" data-label="Description">Honey-fried chicken on Belgian waffles with maple syrup and fresh fruit.</td>
+                        <td class="price" data-label="Price">$75</td>
+                    </tr>
+                    <tr>
+                        <td class="dish-name" data-label="Dish">Grilled Salmon</td>
+                        <td class="description" data-label="Description">Salmon fillet with roasted vegetables and lemon butter sauce.</td>
+                        <td class="price" data-label="Price">$65</td>
+                    </tr>
+                    <tr>
+                        <td class="dish-name" data-label="Dish">Balanced Bowl <span class="tag">V</span></td>
+                        <td class="description" data-label="Description">Grains, fresh vegetables and a light dressing. Our dish of the month.</td>
+                        <td class="price" data-label="Price">$45</td>
+                    </tr>
+                    <tr>
+                        <td class="dish-name" data-label="Dish">Corner Burger</td>
+                        <td class="description" data-label="Description">Beef patty, cheddar, lettuce and tomato on a brioche bun, with fries.</td>
+                        <td class="price" data-label="Price">$22</td>
+                    </tr>
+                </tbody>
+
+                <tbody>
+                    <tr class="category">
+                        <th scope="colgroup" colspan="3">Desserts</th>
+                    </tr>
+                    <tr>
+                        <td class="dish-name" data-label="Dish">Chocolate Cake <span class="tag">V</span></td>
+                        <td class="description" data-label="Description">Warm chocolate cake with vanilla ice cream.</td>
+                        <td class="price" data-label="Price">$11</td>
+                    </tr>
+                    <tr>
+                        <td class="dish-name" data-label="Dish">Berry Cheesecake <span class="tag">V</span></td>
+                        <td class="description" data-label="Description">Creamy cheesecake topped with fresh berries.</td>
+                        <td class="price" data-label="Price">$12</td>
+                    </tr>
+                </tbody>
+
+                <tbody>
+                    <tr class="category">
+                        <th scope="colgroup" colspan="3">Drinks</th>
+                    </tr>
+                    <tr>
+                        <td class="dish-name" data-label="Dish">Fresh Lemonade</td>
+                        <td class="description" data-label="Description">Squeezed in house and lightly sweetened.</td>
+                        <td class="price" data-label="Price">$6</td>
+                    </tr>
+                    <tr>
+                        <td class="dish-name" data-label="Dish">Iced Tea</td>
+                        <td class="description" data-label="Description">Black tea, served sweet or unsweetened.</td>
+                        <td class="price" data-label="Price">$5</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <p class="hint"><span class="tag">V</span> = vegetarian</p>
+
+        <div class="table-actions">
+            <a class="btn" href="payment.html">Order online</a>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div>
+                <h2>Corner Table</h2>
+                <p>Restaurant &amp; Catering Services</p>
+            </div>
+            <div>
+                <h3>Hours</h3>
+                <p>Tue – Sun: 11am – 10pm</p>
+                <p>Closed Mondays</p>
+            </div>
+            <div>
+                <h3>Contact</h3>
+                <p>123 Main Street</p>
+                <p>(555) 123-4567</p>
+            </div>
+        </div>
+        <p class="copyright">&copy; 2026 Corner Table</p>
+    </footer>
+</body>
+</html>
